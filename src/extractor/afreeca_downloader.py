@@ -1,3 +1,7 @@
+import threading
+if not hasattr(threading.Thread, 'isAlive'):
+    threading.Thread.isAlive = threading.Thread.is_alive
+
 import downloader
 from utils import Soup, Downloader, Session, try_n, format_filename, cut_pair, File, get_print, print_error, json
 import ree as re
